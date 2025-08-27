@@ -1,0 +1,53 @@
+# PlatformIO build folders
+.pio/
+.pioenvs/
+.piolibdeps/
+.pio/build/
+.pio/libdeps/
+.pio/test/
+
+# VSCode settings (optional,保留项目个性化设置的话可注释掉)
+.vscode/
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+.vscode/.browse.VC.db*
+
+# macOS 系统文件
+.DS_Store
+
+# 编译中间文件
+*.o
+*.obj
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.exe
+*.out
+*.a
+*.lib
+
+# CMake/IDF (如有使用 ESP-IDF 扩展生成的配置)
+build/
+sdkconfig
+sdkconfig.old
+compile_commands.json
+
+# Logs
+*.log
+
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 单元测试结果
+test/doctest/
+
+# Arduino framework specific (如混用)
+*.elf
+*.bin
+*.hex
+*.map
